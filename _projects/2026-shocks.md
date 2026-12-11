@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Genesis G Series Shock Absorber Passive Response Analysis
-permalink: /projects/MAE3260/
+permalink: /projects/G-Series-Shock-Absorber/
 image: /assets/images/g-series.webp
 ---
 
